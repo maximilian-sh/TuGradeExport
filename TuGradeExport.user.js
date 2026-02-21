@@ -185,11 +185,15 @@
         align-items: center;
         align-self: center;
         margin-left: auto;
+        margin-top: auto;
+        margin-bottom: auto;
         border-radius: 6px;
         overflow: hidden;
         font-family: system-ui, sans-serif;
       }
       #tuwel-export-wrap button {
+        display: flex;
+        align-items: center;
         padding: 6px 14px;
         background: #006699;
         color: #fff;
@@ -199,6 +203,7 @@
         font-weight: 600;
         white-space: nowrap;
         transition: background 0.15s;
+        line-height: 1;
       }
       #tuwel-export-wrap button:hover { background: #004d73; }
       #tuwel-btn-download { border-radius: 6px 0 0 6px; }
